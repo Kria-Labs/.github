@@ -5,23 +5,23 @@
 <h1 align="center">Kria Labs</h1>
 
 <p align="center">
-  <strong>Home of Kria — A fast, clean, and modern programming language.</strong>
+  <strong>Home of Kria — A small, fast, and modern programming language.</strong>
 </p>
 
 <p align="center">
-  Built in Rust with a custom bytecode VM.
+  Built in Rust with a Register VM and an experimental LLVM JIT compiler.
 </p>
 
 ---
 
 ### About Kria
 
-**Kria** is a scripting language that aims to combine good performance with clean and productive syntax.
+**Kria** (`.krx`) is a dynamically typed programming language that aims to combine native-level performance with clean and productive syntax.
 
-- Stack-based bytecode VM with optimizations
-- First-class functions and closures
-- Arrays, objects, and module system
-- REPL support
+- SSA-based Register VM with an experimental native LLVM JIT backend
+- First-class functions, lambdas, and closures
+- Mutable/immutable arrays, objects, and a file-scoped module system
+- Interactive REPL support with persistent session state
 - Official VS Code extension
 
 Currently in active development.
@@ -30,7 +30,7 @@ Currently in active development.
 
 ### Projects
 
-- **[Kria Language](https://github.com/Kria-Labs/kria-lang)** — Main repository
+- **[Kria Language](https://github.com/Kria-Labs/kria-lang)** — Main repository (Rust Register VM & LLVM JIT)
 - **[Kria VS Code Extension](https://github.com/Kria-Labs/kria-vscode)** — Syntax highlighting, IntelliSense, and more
 - **[Kria Website](https://krialang.vercel.app)** — Documentation
 
@@ -46,4 +46,4 @@ Currently in active development.
 
 ### Get Started
 
-Visit the [official website](https://krialang.vercel.app) for documentation and examples.
+Visit the [official website](https://krialang.vercel.app) for documentation and examples, or explore the [Kria Language repository](https://github.com/Kria-Labs/kria-lang) to build from source.
